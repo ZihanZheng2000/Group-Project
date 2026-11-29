@@ -101,6 +101,7 @@
 % Title
 \RequirePackage{titlesec}
 
+\providecommand{\@email}{}
 \newcommand{\email}[1]{%
 	\def \@email {#1}
 }
@@ -117,6 +118,7 @@
 		pdftitle=\@title,
 		pdfauthor=\@author
 	}
+	\egroup
 }
 
 
@@ -219,6 +221,10 @@
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}} % Define a new left-aligned (no justification) column type
 \newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}} % Define a new centred column type
 \setlength\lightrulewidth{0.03em}
+
+\newenvironment{jdftable}
+	{\par\noindent\begin{minipage}{\linewidth}}
+	{\end{minipage}\par}
 
 
 %%
