@@ -1,5 +1,7 @@
 \documentclass[letterpaper]{jdf}
 \usepackage{graphicx,booktabs,array,hyperref}
+\usepackage[export]{adjustbox}
+\usepackage{float}
 
 \author{Human Error}
 \title{Group Project: Splitwise Settling Up --- Check-in 4}
@@ -7,6 +9,41 @@
 \begin{document}
 \maketitle
 
-% Add Check-in 4 content here.
+% Private layout preview. Caption fields are placeholders.
+\section{Final Prototype}
+% TODO: Prototype access and the team's rationale for combining the three flows.
+
+\subsection{Receipt Details}
+% TODO: Explain why the receipt starts collapsed and what opening it reveals.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.47\linewidth,height=.55\textheight,keepaspectratio]{Figures/FinalPrototype/01b_receipt_details.png}
+    \caption{[Team caption]}
+    \label{fig:final-receipt}
+\end{figure}
+
+\clearpage
+\subsection{Split Proposal and Payer Approval}
+% TODO: Describe the proposer and payer roles, the pending state, and the effect of approval.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.47\linewidth,height=.50\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/02_split_proposal.png}
+    \hfill
+    \includegraphics[width=.47\linewidth,height=.50\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/03_payer_approval.png}
+    \caption{[Team caption]}
+    \label{fig:final-split}
+\end{figure}
+
+\clearpage
+\subsection{Reminder and Transfer Report}
+% TODO: Explain the role switch and distinguish reporting an external transfer from recording it.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.47\linewidth,height=.56\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/04_reminder_preview.png}
+    \hfill
+    \includegraphics[width=.47\linewidth,height=.56\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/05_transfer_report.png}
+    \caption{[Team caption]}
+    \label{fig:final-payment-followup}
+\end{figure}
 
 \end{document}
