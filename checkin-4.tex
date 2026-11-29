@@ -19,14 +19,14 @@ We did not think it made sense to remove the second design just because it recei
 
 The prototype is available in our \href{https://github.com/ZihanZheng2000/Group-Project/tree/main/prototypes/final-mobile}{GitHub repository}. Open the \href{https://github.com/ZihanZheng2000/Group-Project/blob/main/prototypes/final-mobile/Shared_Ledger_Mobile_Prototype.html}{standalone HTML file}, click Download raw file, and open the downloaded file in a browser. No installation or account is needed. The demo starts in Chicago Weekend as Alex Kim. Use View as at the top to switch between group members. To start over, go to Account and select Reset demo. Appendix A provides a more detailed walkthrough.
 
-\clearpage
+
 \subsection{Checking the Balance and Receipt}
 
 The first thing Alex sees in Chicago Weekend is that he owes Sam \$12. This is enough information if he just wants to settle up. But if he does not recognize the amount, he can select View breakdown right below the balance. The next screen shows that Alex owes Sam \$27 for dinner, while Sam owes Alex \$15 for parking. Together, these explain the \$12 balance. Alex does not have to open every expense or do the math himself.
 
 We also added a second level of detail. Alex can expand Dinner in Chicago in the balance breakdown, or open the expense from Recent activity and select View breakdown. Figure~\ref{fig:final-receipt} shows the receipt, including the bill total, individual items, tax, tip, and the expense split. The receipt is hidden at first when opening an expense, so it does not take up the entire screen. For custom unequal splits, the app shows the actual assigned amounts rather than suggesting that each receipt item was divided equally.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=.47\linewidth,height=.44\textheight,keepaspectratio]{Figures/FinalPrototype/01b_receipt_details.png}
 \caption{The expanded receipt for Dinner in Chicago. Users can check the bill and see how much each person is responsible for.}
@@ -35,12 +35,12 @@ We also added a second level of detail. Alex can expand Dinner in Chicago in the
 
 This follows the idea of progressive disclosure. We show what most people need first and leave the extra information one tap away. It also reduces the gulf of evaluation: Alex can connect the balance shown by the app to the expenses that produced it. We use words such as You owe and Credit along with the amounts, so users do not have to rely only on color to understand what an expense means for their balance.
 
-\clearpage
+
 \subsection{Fixing an Expense}
 
 Sometimes the balance is easy to understand, but the expense itself is wrong. In our example, Sam paid \$108 for Dinner in Chicago. The original split assigns \$27 to each of four people. Suppose Alex notices that Jordan did not join the dinner. Alex can open the expense and select Edit split. He can set Jordan's amount to \$0 and the other three amounts to \$36 each. He can also enter unequal amounts instead of using an equal split.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=.47\linewidth,height=.46\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/02_split_proposal.png}
 \hfill
@@ -53,7 +53,7 @@ As shown on the left in Figure~\ref{fig:final-split}, the form gives Alex direct
 
 Since Alex did not pay for this expense, he cannot change the shared balance on his own. He submits the new split to Sam instead. The existing amounts stay in place while the request is waiting for approval. This makes it possible to fix a mistake without silently changing what other people owe.
 
-\clearpage
+
 \subsection{Reviewing and Approving a Change}
 
 When we switch to Sam using View as, the same request appears in Recent activity. Sam can select Review split and compare the current amounts with the proposed ones, as shown on the right in Figure~\ref{fig:final-split}. He does not have to remember the original numbers or go back to another screen to look them up. The app also shows that Maya already paid \$27. If Sam approves the new split, Maya has only \$9 left to pay for dinner rather than being asked to pay the entire \$36 again.
@@ -68,12 +68,12 @@ The editing form is also an example of error prevention. Checking that the indiv
 
 There is still a trade-off. A correction can take longer if the payer is unavailable, and a payer's direct edit may affect other people. Our design gives the payer the final decision rather than requiring every group member to approve every change. We would want to test whether that choice feels fair in real expense-sharing situations.
 
-\clearpage
+
 \subsection{Following Up on a Payment}
 
 The third part of our prototype helps users when a payment has not been recorded yet. After approving the dinner split, Sam sees that Alex owes him \$21. Sam can select Remind Alex and review the reminder before sending it. As shown on the left in Figure~\ref{fig:final-payment-followup}, the preview includes the recipient, the amount due, and the expenses behind that amount. Sam can send it immediately, choose a preset delay, or select a custom date and time. A scheduled reminder can also be edited, canceled, or sent early.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=.47\linewidth,height=.46\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/04_reminder_preview.png}
 \hfill
@@ -86,7 +86,7 @@ After Sam sends the reminder, we can switch to Alex and see it from the other si
 
 We wanted the reminder to feel more like a normal conversation between friends than a demand for money. Giving Alex a few useful ways to respond makes it easier to explain what happened. The scheduling options also help Sam avoid having to remember to follow up later. These choices respond to the earlier feedback about social comfort and flexible reminder timing.
 
-\clearpage
+
 \subsection{Confirming Payment and Keeping the App Simple}
 
 Reporting a payment is not the same as recording one. Once Alex submits the transfer report, the \$21 balance remains outstanding and the app says that it is waiting for Sam to check the receipt. Sam can compare Alex's report with the simulated bank activity. If the amount and date match, he can confirm receipt. If they do not match, he can mark the transfer as not received, and Alex can correct the details. This gives both people a way to recover from a mistake without recording a payment that has not been verified.
