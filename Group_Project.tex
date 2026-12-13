@@ -1,39 +1,867 @@
 \documentclass[letterpaper]{jdf}
 \usepackage{graphicx,booktabs,array,hyperref}
+\usepackage[export]{adjustbox}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{attachfile2}
+
+
+
 \author{Human Error}
 \title{Group Project: Splitwise Settling Up}
+\author{
+\texorpdfstring{
+    \textbf{Team Human Error}\\[0.5em]
+    Jiayi Chen\textsuperscript{1},
+    Zilin Xu\textsuperscript{2},
+    Zihan Zheng\textsuperscript{3},
+    Xing Wu\textsuperscript{4},
+    Yue Lu\textsuperscript{5}\\[0.5em]
+    \small
+    \textsuperscript{1}jchen3632@gatech.edu\\
+    \textsuperscript{2}zxu722@gatech.edu\\
+    \textsuperscript{3}zzheng399@gatech.edu\\
+    \textsuperscript{4}xwu600@gatech.edu\\
+    \textsuperscript{5}ylu788@gatech.edu
+}{
+    Team Human Error - Jiayi Chen, Zilin Xu, 
+    Zihan Zheng, Xing Wu, Yue Lu
+}
+}
+
 \begin{document}
 \maketitle
 
-\section{Project Overview}
-Our group project studies how people review, pay, and confirm shared expenses, using Splitwise as an existing interface for task-focused HCI research.
+\section{Introduction}
+
+Managing shared expenses is a common task among friends, roommates, and people traveling together. After a group activity, people need to check their balance, make payments, and confirm settlement. This process can become difficult when bills include taxes and tips, group members modify bills, or payments occur outside the application.
+
+Our project focuses on the \textit{settling-up process for shared expenses}, using Splitwise as an example. We examine three stages: \textit{checking expenses before payment, making and recording payments, and confirming payments afterward}. Through surveys, heuristic evaluation, and product review analysis, we aim to identify user needs and explore improvements to this workflow rather than redesign the entire application.
+
+\section{Initial Pilot Exploration}
+
+Our team of five members explored Splitwise using regular groups and the free versions available in the United States and Canada. 
+\begin{enumerate}[label=\arabic*)]
+\item \textbf{Checking expense details was not always easy.}
+Taxes and tips were not shown separately in the expense details we tested, expense updates sometimes required manual refreshing, and changes were not clearly shown in group expense details.
+
+\item \textbf{Some payment steps were not clear.}
+\textbf{Second, some payment steps were not clear.} After selecting Settle Up,users needed to click a group member's name to continue, although it did not appear clickable. Payments made outside the app also required manual recording.
+\item \textbf{Payment confirmation was limited.}
+Users could record a payment and change the balance without recipient confirmation, potentially creating inaccurate balances. However, requiring confirmation for every payment could increase user effort.
+
+These observations informed our needfinding activities but do not establish validated user needs.
+\end{enumerate}
 
 \section{Needfinding Plan}
-\subsection{}
+\subsection{What are we studying}
+
+For needfinding, we focus on how friends settle shared expenses after a group activity. To investigate the task from complementary perspectives, we plan three separate needfinding activities: A survey to understand users' experiences across different expense-sharing methods. A heuristic evaluation to identify usability issues in Splitwise. And a product review analysis to examine existing user feedback on shared expenses and payment confirmation.
+
+\subsection{Survey}
+
+\begin{enumerate}[label=\arabic*)]
+
+\item \textbf{Recruitment and target size.}
+    
+We aim for about 20 valid responses from classmates and personal contacts who have shared expenses within the past year, using either expense-sharing apps or other methods.  Question 1 screens eligibility. We will report the numbers received, screened out, and retained.
+
+\item \textbf{What participants will do.}
+
+Participants will answer 13 choice questions (Q1–Q13) and two optional open-ended questions (Q14–Q15), drawing on shared-expense experiences from the past year.  Q1 screens eligibility, and Q2 asks what tools or methods groups used. The five stages then cover missing or changed expenses (Q3), how amounts were worked out and what was hard to understand (Q4-Q5), checks and questions before payment (Q6-Q7), payment or offsets and how these were communicated or recorded (Q8-Q9); and evidence of completion or mismatches (Q10-Q11). Q12 asks what actually happened during settlement, While Q13 identifies steps involving extra effort or uncertainty. Q14 asks for one difficult moment, actions, outcome, and possible help, Q15 asks what difficulties or needs the choices missed. Before launch, two or three participants will pilot the survey to assess question clarity and completion time.
+
+\item \textbf{Recording and analysis.}
+
+We will not ask for names, account details, or exact amounts. Choice responses will be summarized using counts and percentages, while written responses will be coded by settlement stage, difficulty, action, and outcome.
+
+\item \textbf{Possible biases}
+
+Classmates and personal contacts form a convenience sample. Recalling one or more experiences across a year may favor memorable problems and blur details. We hear only one person's account and cannot verify whether another friend received the money. The No problem and Cannot remember options help people avoid guessing, while optional example adds context. Some responses may also fall outside our narrower design situation.
+
+\end{enumerate}
 
 \subsection{Heuristic Evaluation of an Existing Interface}
 
-\subsection{}
+We will conduct a heuristic evaluation of Splitwise, focusing on reviewing shared expenses, settling balances, and recording payments. The evaluation will apply Nielsen's usability heuristics, including visibility of system status, consistency and standards, user control and freedom, error prevention, and recognition rather than recall. We will document the usability issues we encounter throughout the tasks and include detailed descriptions and relevant heuristics.
 
-\subsection{}
+One potential bias is confirmation bias because evaluators may focus on issues that are in line with their expectations. To reduce this bias, we will evaluate the entire task flow using the selected heuristics.
+
+\subsection{Analysis of Product Reviews}
+
+We will analyze 50 public Splitwise reviews from the App Store, Google Play, and Trustpilot, focusing on shared experiences, settling up, synchronization, and payment confirmation. For each review, we will note the source, available date, main feedback,and possible user need. We will group similar comments and keep pricing and advertising feedback separate from the task findings.
+
+We will look at positive experiences as well as complaints. These reviews are self-selected and may overrepresent users with strong opinions. Some also describe older versions of the app. We will compare the comments with our pilot observations and survey findings to identify recurring concerns.  The review records and categories will be included in the appendix.
+
+
 
 
 \section{Needfinding Results}
-\subsection{}
+% Add findings after completing the needfinding activities.
+\subsection{Survey Results}\label{survey-results}
+
+We used a survey to learn how friends settle several shared expenses after an activity. We asked how they put together the expense list, understand what they owe, pay each other, and decide when they are finished. We planned to collect about 20 eligible responses. By November 14, 2026, we had 21. All 21 answered "Yes" to the screening question and answered Questions 2--13, so we met our target. The two optional written questions each received seven entries. Three answers to Question 14 and two to Question 15 described a specific difficulty. The final report should add the actual recruitment channels, pilot process, and completion time so we can compare what happened with the plan.
+
+The table groups the main findings by part of the settling-up task. Question numbers point to the full survey and response summary in the appendix. Participants could recall one or more qualifying experiences from the past year. Each count means that many people remembered a situation happening at least once.
+
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.17}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.39\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}@{}}
+\caption{Needfinding Results: Survey}\label{tab:needfinding-survey}\\
+\toprule[0.5pt]
+\textbf{Finding} & \textbf{Survey evidence} & \textbf{What people may need} \\
+\midrule
+\endfirsthead
+\toprule[0.5pt]
+\textbf{Finding} & \textbf{Survey evidence} & \textbf{What people may need} \\
+\midrule
+\endhead
+\endfoot
+\bottomrule
+\endlastfoot
+The expense list may still need work when settlement begins. & Ten people had to gather and add up expenses at settlement because the group had no shared list. Six recalled an omitted expense being added later. Four recalled an expense being added or changed after someone had started paying the earlier balance (Q3). Nine found it effortful or uncertain to make sure every expense was included (Q13). & People need to know which expenses a balance includes, whether the list is still changing, and how a late addition affects payments already underway. \\
+\midrule
+The final amount can be hard to check. & Seven people could not tell which expenses were included or changed. Seven could not check tax, tip, or other adjustments, and five could not see how an expense was split or who was included (Q5). Nine found the final amount or payee effortful or uncertain to understand (Q13). An explanation resolved a question without changing the amount for seven people; a question led to a correction for four (Q7). Written answers also mentioned missing descriptions or breakdowns. & People need a way to trace a combined balance back to its expenses, splits, and available item details. Prototype testing will help us decide how much detail to show at each step. \\
+\midrule
+Expenses change as group members work together. & Six people recalled adding an omitted expense, five recalled changing an expense amount, three recalled changing who shared an expense, and four recalled a change after payment had begun (Q3). & People need to notice changes that affect their balance and have a way to raise and resolve errors. We will test who should handle changes and how the result should appear. \\
+\midrule
+Asking about an unclear amount can feel awkward. & Three people recalled leaving a question unasked because talking about money with friends felt awkward. One write-in described giving up on asking about complex shared charges (Q7). & People may want to check the amount themselves first, then ask about a specific expense if needed. We will separately test how people feel about payment reminders. \\
+\midrule
+Unpaid amounts require follow-up between friends. & Eight people recalled someone reminding or chasing a friend for payment. Six recalled settlement being delayed while waiting for a reply (Q12). & People need to see what is still outstanding and follow up in a way that fits the situation. Prototype testing will focus on when and how to send a reminder. \\
+\midrule
+Payment, the shared record, and final confirmation can get out of step. & Twenty people recalled paying by bank transfer or another payment app (Q8). Fifteen relied on recipient confirmation or on checking their own account as a recipient to decide that a payment was finished (Q10). Three recalled money being sent while the shared record still showed a debt. One recalled the record showing "paid" before the recipient said the money arrived (Q11). & People need to distinguish a payment sent, a shared record updated, and money received. They also need a way to talk through and fix a mismatch. Later testing will explore when an extra confirmation step helps. \\
+\end{longtable}
+}
+
+The survey also includes smooth settlements. Ten people said nothing about the amount was hard to understand (Q5). Fifteen selected the standard "no mismatch noticed" answer (Q11), and six recalled no noticeable extra hassle (Q12). A design should help with exceptions while keeping routine settlement simple. The survey also shifted our attention: we had initially focused more on payment and final confirmation, but preparing the expense list and explaining the amount matter before anyone pays.
+
+These 21 convenience-sample responses help us identify types of problems. Estimating how common they are among all users, comparing payer and recipient roles, or following cause and effect within one settlement would require more detailed participant data.
+
 
 \subsection{Heuristic Evaluation Results}
 
-\subsection{}
+We evaluated Splitwise by reviewing shared expenses, settling balances, and recording payments. Overall, Splitwise clearly shows how much each person owes and uses consistent colors to indicate balances. However, we also found some usability issues. Supporting screenshots are included in the Appendix~\ref{app:heuristic}.
 
-\subsection{}
+\begin{enumerate}[label=\arabic*)]
+
+	\item \textbf{Difficulty Understanding Balances (Recognition Rather Than Recall)}
+    
+    Users can see how much they owe for each expense, but the details of how the expenses are split are not directly displayed. They need to go into the editing options to view the split amounts. The Settle Up page shows the total balance between two people, not the individual expenses that make up the balance. Therefore, users may need to review different expenses repeatedly to understand why they owe a certain amount.
+    \item \textbf{Limited Payment Confirmation (Error Prevention)}
+    
+    When recording a payment, users can enter any amount, even if it exceeds the actual amount owed. The app records the payment and updates the balance without requiring confirmation from the recipient. For example, a \$100 payment was recorded even though the actual amount owed was less than \$100. This reversed the balance, making the other person owe money instead, even though no money was actually transferred through the app.
+    \item \textbf{Ability to Delete Other People's Payments (User Control and Freedom / Error Prevention)}
+    
+    Users can delete payment records between other group members, even if they were not involved in the transaction. Although the app displays a confirmation prompt before deletion, it does not require permission from the people involved. The deletion appears in other group members' Activity history, but it can still affect their balances without their approval.
+    \item \textbf{Difficulty Tracking Balance Changes (Visibility of System Status / Recognition Rather Than Recall)}
+    
+    Splitwise keeps a history of expense updates and deleted payments in the Activity section. However, users may not easily understand how these changes affect the current balance. They need to check different expenses and activity records to figure out what has changed. This may be more confusing when multiple group members make changes.
+
+\end{enumerate}
+
+Overall, Splitwise supports balance tracking and expense recording, but clearer breakdowns, more visible changes, and improved payment safeguards may enhance usability.
+
+\subsection{Analysis of Product Reviews}
+
+We reviewed 50 comments: 18 from the App Store, three from Google Play, and 29 from Trustpilot. In 26 reviews (52\%), the main issue was pricing, ads, or expense-entry limits, which We categorized separately from settlement-related issues.
+
+Some reviewers had trouble understanding the amount they owed. Reviews 9, 10, 32, and 40 mentioned unclear spending details or checking the figures with another tool. This suggests that showing a final amount may not be enough for users to check their share.
+
+The comments also showed problems with different parts of settlement. Review 6 described difficulty finding how to record a payment made outside the app. Reviews 48 and 49 discussed delays in receiving or 
+transferring money. Review 29 raised a separate concern about other members changing or deleting shared expenses.
+
+These comments give us reasons to study clearer amounts, payment records, and control over shared expenses. However, they do not tell us whether requiring the recipient to confirm every payment would help. We will explore this question in the survey. The review records and coding are provided in
+Appendix~\ref{app:reviews}.
+
+\subsection{Insights Across the Three Needfinding Activities}\label{insights-across-the-three-needfinding-activities}
+
+\textbf{First, a combined balance should lead back to the expenses and calculations behind it.} Survey respondents raised questions about which expenses were included, adjustments such as tax, and who shared each cost. Sometimes an explanation resolved the question; sometimes it led to a correction. In our heuristic evaluation, Splitwise showed the total balance between two people on its settlement page, while the split for each expense had to be found elsewhere. Public reviews also described difficulty understanding amounts or using another tool to check them. Together, these findings support a breakdown people can open when they need it. Our prototype will test whether showing expenses and then receipt items helps people check the amount without slowing down an easy settlement.
+
+\textbf{Second, changes made during settlement need a clear person responsible and a clear path to resolution.} Survey respondents recalled omitted expenses, changed amounts, and changed splits, sometimes after payment had started. In the heuristic evaluation, Splitwise\textquotesingle s activity history and current balance appeared in different places. A group member could also delete another person\textquotesingle s payment record, although the app showed a deletion prompt. A public review expressed concern about other members changing shared expenses. These findings point to a need to notice changes, understand their effect on balances, and correct disputed records. We therefore propose that the creator of an expense handle changes requested by other members. Prototype testing will show whether this makes responsibility clearer and how it affects the time needed to settle.
+
+\textbf{Third, payment follow-up and gaps between payment and the shared record involve communication between friends.} Survey respondents recalled reminders, waits for replies, and a few cases where a payment and the shared record did not agree. In Splitwise, recording a payment changed the balance immediately, even when the recorded amount was greater than the debt. The money itself still moved outside the app. A public reviewer also had trouble finding how to record an offline payment. These findings led us to explore a flow with a reminder, a payer\textquotesingle s reply, a recipient\textquotesingle s check, and an updated record. We will test whether it helps people find and resolve differences, along with the work and social pressure it adds.
+
+The three activities showed three linked problems: how to check an amount, how to stay informed when expenses change, and how to move a payment through to completion.
+
+The survey included experiences with expense apps, group chats, and calculations done by friends. Some people could not see how expenses and adjustments made up a balance. Others saw expenses change after payment began or needed to remind a friend to pay. The Splitwise evaluation showed where those problems could appear in an interface: the settlement page showed only the total between two people, the activity history was separate from the current balance, and a manually recorded payment changed the balance even though no money moved through the app. Public reviews added examples of people using Excel to check amounts, worrying about others changing expenses, and struggling to find the offline-payment action. Other reviewers liked the app\textquotesingle s existing expense and debt tracking.
+
+Each activity answers a different kind of question. The survey asked about the path from checking expenses to paying and deciding that the group was settled. It also included people who did not use Splitwise, so it helped us understand the task beyond one app. The interface evaluation showed where people would look for split details and change history, and what happened to the balance after a payment was recorded. That gives us concrete screens and actions to consider in our prototypes. Public reviews showed what Splitwise users chose to bring up on their own, including both problems and features they found useful. Together, the survey widened our view, the evaluation showed possible causes in the interface, and the reviews let us check whether users independently raised similar concerns.
+
+There are still questions to test. Most of the 21 survey respondents came from team members\textquotesingle{} friends and relatives. Their habits may be similar, and they answered from memory. The interface evaluation followed one set of tasks in Splitwise; we still need to see how participants handle these situations themselves. The reviews span app versions, more than half mainly discuss pricing, ads, or entry limits, and people often post when they feel strongly. In the next prototype evaluation, participants will check an amount, request a change, and respond to a reminder in the same settlement scenario. We will look at what helps them and where the new steps cause waits or uncomfortable conversations.
+
+\section{Initial Brainstorming Plan}
+
+All five members will review the findings from our survey, heuristic evaluation, and product review analysis, then revisit our individual ideas and shared Splitwise trial. We will focus on the shared-expense settlement process, from reviewing balances and correcting expenses to following up on payments. Each member willgenerate ideas independently before group discussion.
+
+We will follow four rules:
+(1) \textit{Expressiveness}: welcome unusual or unfinished ideas;
+(2) \textit{Nonevaluation}: avoid criticism during idea generation;
+(3) \textit{Quantity}: generate as many ideas as possible; and
+(4) \textit{Building}: expand on others' suggestions.
+
+Starting independently should reduce early conformity. Taking turns gives everyone space to speak, while postponing criticism helps reduce evaluation apprehension. To address confirmation bias, we will compare ideas against findings from all three methods, including successful settlement experiences. We will also ask whether new controls or confirmation steps add unnecessary work.
+
+After generating ideas, we will evaluate ideas based on user needs, task clarity, user effort, and prototyping feasibility, then select three alternatives for medium-fidelity prototypes. Each prototype will cover the organizer's full workflow, with unchanged steps matching the baseline for later comparison.
+
+\section{Brainstorming Results and Design Alternatives}
+
+During brainstorming, we identified three key challenges in settling up: understanding how balances are calculated, correcting expenses after payments begin, and following up on unpaid balances. We discussed five ways to address these situations and chose three for medium-fidelity prototypes.
+
+\begin{jdftable}
+\small
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.16}
+\captionof{table}{Brainstorming Results and Design Alternatives}\label{tab:brainstorming-design-alternatives}
+\begin{tabular}{@{}p{0.20\linewidth}p{0.34\linewidth}p{0.42\linewidth}@{}}
+\hline
+\textbf{Idea we discussed} & \textbf{What a person would do} & \textbf{Benefit, drawback, and decision} \\
+\hline
+\textbf{Enter every receipt item by hand} & When adding a dinner expense, the person who paid would type in each item, the tax, the tip, and each person\textquotesingle s share. & Preserves details but requires substantial effort. \textbf{Not selected.} \\
+\hline
+\textbf{Open up the amount due} & Expand a balance to view contributing expenses, receipt items, and individual shares. & Improves transparency but may add complexity.\textbf{Selected for Prototype 1.} \\
+\hline
+\textbf{Ask the expense creator to make a change} & Request corrections; the creator reviews their effects on balances and approves or rejects them. & Prevents unexpected changes but may delay settlement. \textbf{Selected for Prototype 2.} \\
+\hline
+\textbf{Send a reminder and allow a reply} & Remind a friend about an unpaid balance and receive a reply about payment status. & Supports follow-up but may create social pressure. \textbf{Selected for Prototype 3.} \\
+\hline
+\textbf{Require both people to confirm every payment} & The recipient confirms receipt after the payer records a payment. & Improves verification but adds steps and may delay completion. \textbf{Not selected.} \\
+\hline
+\end{tabular}
+\end{jdftable}
+
+\textbf{Prototype 1: A personal settlement breakdown.} A person in the group sees whom they need to pay and how much. If the amount seems higher than expected, they can open it to see which expenses, such as dinner and transportation, make up the total. Opening the dinner expense shows the items imported from its scanned receipt, the tax, the tip, and who shares each item. This lets the person check the amount and point to the exact expense or item if something is wrong. We will test whether the breakdown answers people\textquotesingle s questions while still letting those with no questions settle quickly.
+
+\textbf{Prototype 2: Change requests handled by the expense creator.} Suppose a dinner expense for a group of four was split four ways, but only three friends attended. A group member can request a change on that expense and explain who should be included. The person who created the expense sees each person\textquotesingle s amount before and after the proposed change, then approves or rejects the request.. The affected members see the decision and their updated balances, including anyone who already paid the old amount. We will test whether the request and its result are easy to understand, and whether waiting for the creator delays settlement.
+
+\textbf{Prototype 3: Payment reminders and status updates.} A recipient sees that a friend still has an outstanding payment and sends a reminder that shows the amount and related expenses. The friend can reply that they will pay later or that they have already sent a bank transfer. In the second case, the recipient checks whether the money arrived and updates the shared record. If the money has not arrived or the amount is in question, they can keep working through that payment. We will test whether reminders help people finish settling up and notice differences between payments and records, and whether the reminder feels too pushy.
+
+All three prototypes use the same group of friends and the same recorded expenses. The receipts have already been scanned before the scenario begins, so the prototypes focus on settling up. Each prototype then uses the situation that best tests its idea: checking an amount, correcting a split, or responding to a reminder. This gives participants a concrete task and lets us compare the help each design provides with the extra work it adds.
+
+\section{Initial Prototyping}
+Based on our needfinding results, we proposed three design alternatives to improve the overall user experience of Splitwise when reviewing, settling, and managing shared expenses. Each alternative addresses a different usability issue identified in the research.
+
+\subsection{Design Alternative 1: Detailed Expense and Balance Breakdown}
+Our needfinding results showed that users had difficulty understanding how their balances were calculated. The first prototype aims to address the problem of insufficient transparency in expense and balance information. On the individual expense page, users can see the total amount, the payer, and the amount each person needs to pay. Users can also expand a section to view more details, such as the subtotal, taxes, tips, and how the total is divided among group members.
+
+If the total balance between two users is made up of multiple expenses, users can click "View Breakdown" on the balance page to view all the expenses that make up the total balance. Each expense can also be expanded to view the details without leaving the current page.
+
+To avoid showing too much information at once, the main page only displays a summary, and detailed information is shown only when users need it. This follows the HCI principles of recognition rather than recall and simplicity. It helps users understand the total balance without requiring them to search through multiple expenses.
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=6cm,keepaspectratio]
+    {Figures/expense_breakdown.png}
+    \caption{Individual Expense Breakdown}
+    \label{fig:expense_breakdown}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=6cm,keepaspectratio]
+    {Figures/balance_breakdown.png}
+    \caption{Balance Breakdown Between Two Users}
+    \label{fig:balance_breakdown}
+\end{figure}
+
+\subsection{Design Alternative 2: Controlled Editing and Change Requests}
+Our heuristic evaluation found that users could modify or delete payment records involving other group members. The second prototype aims to prevent expenses and payment records from being unexpectedly modified. For expenses, only the creator can directly modify them. If other members find any errors, they can click "Request Change" to submit a change request, and the creator can decide whether to approve or reject it.
+
+For payment records, modifications or deletions require confirmation from both the payer and the recipient. Other group members cannot directly modify or delete them, but if any errors are found, they can submit a change request. Once a change is approved, the affected members can see their updated balances.
+
+The prototype shows the process of submitting a request, reviewing the proposed change, and displaying the approval status. This design follows the HCI principles of error prevention and user control and freedom by reducing unexpected changes while still allowing other users to correct mistakes.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=6cm]{Figures/change_request_after.png}
+	\caption{Submitted Change Request and Review Status}
+	\label{fig:change_request_after}
+\end{figure}
+\vspace{-0.4cm}
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=6cm]{Figures/change_request_approval.png}
+	\caption{Approved Request}
+	\label{fig:change_request_approval}
+\end{figure}
+
+\subsection{Design Alternative 3: Customizable Payment Reminders}
+Our survey results showed that some users struggled with reminding others about unpaid expenses and  waiting for a response. The third prototype focuses on reminders settings rather than implementing the full two-way conversation proposed during brainstorming. Expense creators can set reminders for unpaid balances, choosing from preset options of 1 day, 3 days, 5 days, or 30 days, or setting a custom interval.  Users can view, modify, or cancel reminders, which automatically stop when a payment is marked as completed.
+
+
+This design reduces the need for users to manually send reminders and makes it easier for everyone to track unpaid balances. The design supports visibility of system status and user control by making reminder settings and payment status clear.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=6cm]{Figures/payment_reminder_before.png}
+	\caption{Payment Reminder Scheduling}
+	\label{fig:payment_reminder_before.png}
+\end{figure}
+
+
+\section{Evaluation Planning}
+
+We plan to use an online survey to understand how users respond to our three prototype designs. Each prototype addresses a different problem in the expense settlement process: having trouble understanding how the total amount owed was calculated, finding an incorrectly assigned expense but not knowing how to request a correction, and still seeing an outstanding balance in the shared ledger after making a bank transfer. We want to find out whether participants think these improvements would help solve these problems, whether the proposed steps are easy to understand, and whether the new features might make the settlement process more complicated. Their feedback will help us decide which features to keep or improve in our final prototype.
+
+We will recruit people who have experience sharing expenses with others, including classmates, members of other project groups, and personal contacts. Participants will review screenshots of all three prototypes presented directly in the online survey. Each prototype will come with a short scenario explaining the situation and the problem they need to solve. The screenshots will illustrate the proposed interface and the steps users would follow in each scenario. After reviewing each design, participants will answer the related survey questions.
+
+The survey will ask participants to rate each prototype on several aspects, such as how helpful the feature would be in the given situation, whether they know what to do next, whether the final amount or payment status is clear, and how much effort they expect the process to require. In addition to these ratings, we will include open-ended questions asking participants what they find helpful, what they find confusing, and whether any steps might feel uncomfortable or inconvenient when sharing expenses with friends. This will help us understand not only how participants rate each design, but also why they give those ratings.
+
+After collecting the responses, we will summarize the ratings for each prototype to identify which improvements participants perceive as helpful and which steps they expect to require more effort. We will compare the ratings across the three prototypes and, if we find differences, look more closely at which pairs of prototypes differ. We will also group the written responses into common themes, such as unclear explanations of amounts owed, concerns about delays in handling correction requests, or payment reminders that might make users feel pressured. By looking at both the ratings and written feedback, we can identify the perceived strengths of each design and areas that may need improvement. Since the three prototypes address different parts of the settlement process, we will interpret the results in the context of each scenario rather than using a single overall score to decide which prototype is best. As participants will review static screenshots rather than interact with the prototypes, the evaluation will focus on their perceptions and expectations rather than actual task performance. The specific survey questions and scenarios are provided in the following sections.
+
+
+\section{Evaluation Result}
+\subsection{Participants and Procedure}
+Participants were recruited through convenience sampling, with team members distributing the online survey to friends and classmates. Of the 20 participants, 19 (95\%) had previous expense-sharing experience, including eight who had used Splitwise, four who had used other expense-splitting applications, and seven who had split expenses manually. Fourteen participants (70\%) reported sharing expenses at least once a month.
+Participants reviewed all three alternatives through the scenarios and prototype screenshots provided in the survey. Each alternative was evaluated based on perceived usefulness, ease of understanding, ease of use, and likelihood of use. Participants also answered alternative-specific questions, provided open-ended feedback, and identified the most useful and easiest-to-use alternatives.The evaluation survey and anonymized responses are provided in the Appendix.
 
 
 
-\section{Appendices}
-\subsection{Heuristic Evaluation Screenshots}
+\subsection{Quantitative Results}
+Quantitative analyses were conducted in Python using pandas for data preprocessing and descriptive statistics, SciPy for statistical testing, and statsmodels for p-value adjustment. Responses to the four common evaluation questions were converted to a five-point scale, with higher scores representing more positive evaluations.
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{5pt}
+    \caption{Mean Ratings and Standard Deviations}
+    \label{tab:mean_ratings}
+    \begin{tabular}{lccc}
+        \toprule
+        Evaluation Metric & Alternative 1 & Alternative 2 & Alternative 3 \\
+        \midrule
+        Usefulness           & 4.00 (0.86) & 3.25 (1.07) & 3.70 (0.86) \\
+        Ease of Understanding & 4.35 (0.81) & 3.80 (1.32) & 4.30 (0.86) \\
+        Ease of Use          & 4.25 (0.79) & 3.50 (1.19) & 4.50 (0.61) \\
+        Likelihood of Use    & 4.00 (0.79) & 3.05 (1.10) & 3.85 (0.99) \\
+        \bottomrule
+    \end{tabular}
+
+    \vspace{2pt}
+    {\footnotesize \textit{Note: Values represent mean (standard deviation), $N=20$.}}
+\end{table}
+
+As shown in Table 1, Alternative 1 received the highest mean ratings for usefulness, ease of understanding, and likelihood of use, suggesting that participants valued understanding how their outstanding balances were calculated. Alternative 3 received the highest ease-of-use rating (M = 4.50, SD = 0.61), indicating that its reminder settings were perceived as straightforward. Alternative 2 scored lowest across all four measures, suggesting that the change request process may introduce additional interaction effort.
+Regarding overall preferences, 70\% selected Alternative 1 as the most useful, followed by Alternative 3 (25\%) and Alternative 2 (5\%). Alternative 3 was considered the easiest to use by 50\% of participants, followed by Alternative 1 (35\%) and Alternative 2 (15\%). These results suggest that perceived usefulness and ease of use do not necessarily lead to the same preference.
+The alternative-specific questions also received positive responses. For Alternative 1, 80\% found it easy to identify where the total balance came from. For Alternative 2, 80\% considered the change request process clear. For Alternative 3, 80\% felt comfortable using reminders to follow up with a friend.
+
+\subsection{Statistical Analysis}
+Since the same participants evaluated all three alternatives using ordinal rating scales, Friedman tests were conducted to examine differences across the alternatives. Holm correction was applied across the four evaluation measures to account for multiple testing, with a significance level of 0.05.
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{6pt}
+    \caption{Friedman Test Results}
+    \label{tab:friedman}
+    \begin{tabular}{lcccc}
+        \toprule
+        Evaluation Metric & $\chi^2$ & df & $p$-value & Adjusted $p$ \\
+        \midrule
+        Usefulness            & 8.780  & 2 & 0.0124 & \textbf{0.0248} \\
+        Ease of Understanding & 3.500  & 2 & 0.1738 & 0.1738 \\
+        Ease of Use           & 12.689 & 2 & 0.0018 & \textbf{0.0070} \\
+        Likelihood of Use     & 11.839 & 2 & 0.0027 & \textbf{0.0081} \\
+        \bottomrule
+    \end{tabular}
+
+    \vspace{2pt}
+    {\footnotesize \textit{Note: Bold values indicate significance after Holm correction ($\alpha=0.05$).}}
+\end{table}
+
+As shown in Table 2, statistically significant differences were found in usefulness, ease of use, and likelihood of use, but not in ease of understanding.
+For the three significant measures, post-hoc Wilcoxon signed-rank tests were conducted to identify which pairs of alternatives differed. Holm correction was applied to the three pairwise comparisons within each measure.
+
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{6pt}
+    \caption{Pairwise Wilcoxon Signed-Rank Test Results}
+    \label{tab:wilcoxon}
+    \begin{tabular}{lccc}
+        \toprule
+        Evaluation Metric & A1 vs. A2 & A1 vs. A3 & A2 vs. A3 \\
+        \midrule
+        Usefulness        & 0.0513 & 0.2096 & 0.2059 \\
+        Ease of Use       & \textbf{0.0365} & 0.1317 & \textbf{0.0047} \\
+        Likelihood of Use & \textbf{0.0054} & 0.4669 & \textbf{0.0209} \\
+        \bottomrule
+    \end{tabular}
+
+    \vspace{2pt}
+    {\footnotesize \textit{Note: All $p$-values are Holm-adjusted. Bold values indicate significance ($\alpha=0.05$).}}
+\end{table}
+
+The pairwise comparisons indicated that Alternatives 1 and 3 received significantly higher ratings than Alternative 2 for ease of use and likelihood of use. No significant differences were found between Alternatives 1 and 3. Although the overall Friedman test for usefulness was significant, none of its pairwise comparisons remained significant after correction.
+The findings should be interpreted cautiously because the small sample size, convenience sampling, and different evaluation scenarios may limit generalizability and comparability. Additionally, the ratings reflect perceived usability rather than observed task performance.
+
+
+\subsection{Qualitative Results}
+Open-ended responses were grouped into common themes to identify the strengths, limitations, and potential improvements of each alternative.
+\begin{enumerate}[label=\arabic*)]
+\item \textbf{Alternative 1: Expense Transparency and Clarity.}
+ Participants valued understanding total balances without checking individual expenses. Suggested improvements included clearer positive and negative balance indicators, unequal expense allocations, and more prominent total bill amounts.
+\item \textbf{Alternative 2: Editing Control and Interaction Effort.}
+Participants appreciated correcting expenses and preventing unauthorized changes but questioned the additional approval steps and frequency of use. Clearer comparisons between original and proposed amounts were requested, highlighting a trade-off between editing control and efficiency.
+\item \textbf{Alternative 3: Reminder Convenience and Social Comfort.}
+Participants valued scheduled reminders for reducing memory burden and social discomfort. Suggestions included default reminders, flexible scheduling, and clearer identification of recipients
+\end{enumerate}
+\subsection{Design Implications}
+The alternatives offer complementary benefits. Alternative 1 should remain a core feature with clearer balance indicators. Alternative 2 requires a simplified approval process, while Alternative 3 could incorporate default reminders and flexible scheduling.
+One participant also suggested combining all three alternatives. Rather than selecting a single preferred alternative, the findings will guide feature integration and refinement.
+
+
+\section{Second Iteration Planning}
+
+\subsection{Second Iteration Needfinding}
+
+The first iteration helped us better understand what users value and where additional functionality may introduce unnecessary effort. Among the 20 participants, 70\% selected Alternative 1 as the most useful design, while Alternative 3 received the highest ease-of-use rating (4.50 out of 5). These findings suggest that users value both transparency and simplicity in the expense settlement process.
+
+Alternative 2 received the lowest ratings for ease of use (3.50) and likelihood of use (3.05). However, participants still appreciated having a way to correct expenses and prevent unauthorized changes. This suggests that the underlying user need remains important, but the interaction needs to be simplified.
+
+The evaluation also helped us recognize that a feature can be valuable in specific situations even if it is not used frequently. This highlights the importance of balancing functionality with interaction effort.
+
+Since the first evaluation provided sufficient quantitative and qualitative feedback to guide these improvements, we do not plan to conduct a separate needfinding activity. Instead, we will explore the remaining usability questions through the evaluation of our interactive prototype.
+
+\subsection{Design Selection and Integration}
+Although Alternative 1 was selected as the most useful design by the majority of participants, we decided to combine all three alternatives instead of choosing only one.
+
+Each alternative addresses a different problem identified during the initial needfinding. Selecting only Alternative 1 would improve expense transparency, but it would not address the other two problems. Similarly, the lower ratings for Alternative 2 do not necessarily mean that the corresponding user needs are not important. Instead, they suggest that the current design needs further improvement.
+
+We plan to base the final prototype on Alternative 1 and integrate Alternatives 2 and 3 into the expense settlement process. Users may need to check their balances, correct inaccurate expenses, or follow up on outstanding payments. Integrating these features will support different user needs within the same application.
+
+Since the three alternatives already address the main problems identified during our initial needfinding, we do not believe that a completely new design alternative is necessary. Our focus will be on improving the existing designs and integrating them without introducing unnecessary complexity.
+
+\subsection{Design Refinement}
+Since Alternative 1 received positive feedback, we plan to retain most of the original design. Our main focus will be on improving the clarity of financial information, particularly through clearer balance indicators and better support for unequal expense splits. We also want to make it easier for users to take further actions after reviewing their expenses.
+
+Alternative 2 will require the most extensive changes. Participants valued the ability to correct expenses but raised concerns about the additional effort involved in the approval process. We identified the text-based request process as a potential source of this effort, as the requester needs to describe the correction and the expense creator needs to interpret it.
+
+We plan to allow users to directly edit the proposed expense split and submit the revised version for approval. This approach should make it easier to communicate and review the proposed changes while maintaining control over expense changes.
+
+By using direct manipulation while retaining the approval mechanism, we hope to reduce the cognitive load for both parties and achieve a better balance between efficiency and editing control.
+
+For Alternative 3, participants appreciated the convenience of scheduled reminders and their potential to reduce the social discomfort of asking friends for money. We plan to retain the reminder feature while improving its connection with the balance review process, providing more flexible scheduling options, and allowing users to respond to reminders. Since ease of use was a key strength of this alternative, we aim to preserve its simplicity while making payment-related communication more convenient.
+
+\subsection{Second Iteration Prototyping Plan}
+In the first iteration, we used web-based prototypes to present our design ideas and collect feedback. The evaluation was based on static screenshots, which helped us understand participants' perceptions of the three designs but did not capture how they would interact with the interfaces.
+
+In the second iteration, we plan to develop a higher-fidelity, interactive mobile prototype. A mobile interface better matches everyday expense-sharing situations and allows participants to complete realistic tasks, observe how their actions affect shared balances, and experience the workflow from different group members' perspectives.
+
+Our overall goal for the second iteration is to create a more complete and connected expense settlement experience while keeping everyday interactions simple.
+
+\section{Final Prototype}
+
+\subsection{What We Built}
+
+We integrated our three earlier designs into a single interactive mobile prototype called Shared Ledger. The prototype introduces three key features: transparent balance and receipt breakdowns, expense correction through an approval process, and in-app payment reminders. We retained Splitwise's familiar interface and navigation structure to reduce the learning effort for existing users.
+
+The final prototype can be accessed directly through a \href{https://test.lanzhounoodlesmtl.com/}{web browser} without downloading files, installing software, or creating an account. A \href{https://github.com/ZihanZheng2000/Group-Project/blob/main/prototypes/final-mobile/Shared_Ledger_Mobile_Prototype.html}{standalone HTML version} is also available in our GitHub repository.
+
+Users can switch between group members using \textit{View as} and restart the demo by selecting \textit{Reset demo} under \textit{Account}. A detailed walkthrough is provided in Appendix~\ref{app:final-prototype-walkthrough}.
+
+\subsection{Checking the Balance and Receipt}
+
+The first thing Alex sees in Chicago Weekend is that he owes Sam \$12. This is enough information if he just wants to settle up. But if he does not recognize the amount, he can select View breakdown right below the balance. The next screen shows that Alex owes Sam \$27 for dinner, while Sam owes Alex \$15 for parking. Together, these explain the \$12 balance. Alex does not have to open every expense or do the math himself.
+
+We also added a second level of detail. Alex can expand Dinner in Chicago in the balance breakdown, or open the expense from Recent activity and select View breakdown. Figure~\ref{fig:final-receipt} shows the receipt, including the bill total, individual items, tax, tip, and the expense split. The receipt is hidden at first when opening an expense, so it does not take up the entire screen. For custom unequal splits, the app shows the actual assigned amounts rather than suggesting that each receipt item was divided equally.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.47\linewidth,height=.44\textheight,keepaspectratio]{Figures/FinalPrototype/01b_receipt_details.png}
+\caption{The expanded receipt for Dinner in Chicago. Users can check the bill and see how much each person is responsible for.}
+\label{fig:final-receipt}
+\end{figure}
+
+This follows the idea of progressive disclosure. We show what most people need first and leave the extra information one tap away. It also reduces the gulf of evaluation: Alex can connect the balance shown by the app to the expenses that produced it. We use words such as You owe and Credit along with the amounts, so users do not have to rely only on color to understand what an expense means for their balance.
+
+\subsection{Fixing an Expense}
+
+Sometimes the balance is easy to understand, but the expense itself is wrong. In our example, Sam paid \$108 for Dinner in Chicago. The original split assigns \$27 to each of four people. Suppose Alex notices that Jordan did not join the dinner. Alex can open the expense and select Edit split. He can set Jordan's amount to \$0 and the other three amounts to \$36 each. He can also enter unequal amounts instead of using an equal split.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.47\linewidth,height=.46\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/02_split_proposal.png}
+\hfill
+\includegraphics[width=.47\linewidth,height=.46\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/03_payer_approval.png}
+\caption{Left: Alex proposes a new split. Right: Sam reviews the current and proposed amounts before approving or declining the change.}
+\label{fig:final-split}
+\end{figure}
+
+As shown on the left in Figure~\ref{fig:final-split}, the form gives Alex direct control over each person's amount. It starts with the current split, so he does not need to enter everything from scratch. The app also shows how much of the total has been assigned. The submit button is disabled until the amounts are valid and add up to the full bill. Alex can leave a short note explaining the change, but he does not have to write one.
+
+In our prototype, the person who creates an expense is assumed to be the person who paid for it. Since Alex is not the expense creator, he cannot change the shared balance on his own. He submits the new split to Sam instead. The existing amounts stay in place while the request is waiting for approval. This makes it possible to fix a mistake without silently changing what other people owe.
+
+When switching to Sam using \textit{View as}, Sam can review the proposed split and compare it with the original one (Figure~\ref{fig:final-split}, right). If approved, Alex's balance increases from \$12 to \$21 after accounting for the parking credit. The system also considers previous payments. For example, Maya, who has already paid \$27 toward the dinner expense, only needs to pay the remaining \$9 for dinner. If the request is declined, the original split remains unchanged.
+
+Expense creators can also directly edit their own expenses without submitting a request to themselves. This avoids unnecessary approval steps while maintaining control over changes proposed by other group members. The design balances editing control with interaction efficiency, addressing the concerns raised in our first evaluation.
+
+Validating the proposed amounts before submission supports \textit{error prevention}. Displaying the original and proposed splits side by side supports \textit{recognition rather than recall}, while showing the request status improves \textit{visibility of system status}. Together, these features are designed to make the correction process easier to understand without removing the safeguards that users valued.
+
+There is still a trade-off: requiring approval may delay a correction if the expense creator is unavailable, while allowing creators to directly edit their own expenses may affect other group members. Our design aims to balance these concerns without requiring approval for every change.
+
+\subsection{Following Up on a Payment}
+
+The third part of our prototype helps users when a payment has not been recorded yet. After approving the dinner split, Sam sees that Alex owes him \$21. Sam can select Remind Alex and review the reminder before sending it. As shown on the left in Figure~\ref{fig:final-payment-followup}, the preview includes the recipient, the amount due, and the expenses behind that amount. Sam can send it immediately, choose a preset delay, or select a custom date and time. A scheduled reminder can also be edited, canceled, or sent early.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=.43\linewidth,height=.36\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/04_reminder_preview.png}%
+\hspace{0.8em}%
+\includegraphics[width=.43\linewidth,height=.36\textheight,keepaspectratio,valign=t]{Figures/FinalPrototype/05_transfer_report.png}
+\caption{Left: Sam reviews a payment reminder. Right: Alex reports a transfer that he has already made outside the app.}
+\label{fig:final-payment-followup}
+\end{figure}
+
+After Sam sends the reminder, we can switch to Alex and see it from the other side. Alex has three choices: he can say he will pay later, ask a question about the amount, or say that he already paid. The last option is shown on the right in Figure~\ref{fig:final-payment-followup}. Alex can enter the amount and date of his transfer and add an optional message.
+
+We wanted the reminder to feel more like a normal conversation between friends than a demand for money. Giving Alex several ways to respond allows him to explain his situation rather than simply receiving a request for payment. Flexible scheduling reduces the need for Sam to remember to follow up manually, while the ability to review, edit, or cancel a reminder supports \textit{user control and freedom}. These design decisions respond to the earlier feedback about convenience, social comfort, and flexible reminder timing.
+
+\subsection{Interface Design and Prototype Scope}
+
+We integrated the three earlier designs into a unified mobile interface while retaining Splitwise's familiar navigation structure. This follows the principle of \textit{consistency and standards}, reducing the learning effort for existing users. We also used icons with text labels to make navigation easier to understand. The new features are integrated into existing expense-sharing workflows rather than introduced as separate navigation tabs.
+
+The prototype is implemented with React and TypeScript, with browser storage for local state persistence. Users can add and edit expenses, submit and review correction requests, and see balances update.
+
+The \textit{View as} menu is primarily a testing feature rather than a feature intended for the actual application. It allows participants to experience interactions from different group members' perspectives without requiring multiple accounts or devices. Changes are shared between the simulated users, allowing participants to observe how one person's actions affect another person's balance.
+
+The prototype is not connected to real banking or payment services. Reminder delivery is simulated locally. Scheduled reminders are processed when the prototype is open or reopened after the scheduled time.
+
+\section{Video Prototype}
+
+The \href{https://drive.google.com/file/d/1ljgZOxn0y3mYICp4i7RKX1oZl257o-SS/view?usp=sharing}{video demonstration} provides a walkthrough of Shared Ledger, including balance and receipt inspection, expense correction and approval, and payment reminder management.
+
+The demonstration shows the interactions from different group members' perspectives and explains the rationale behind key design decisions. The video can be viewed directly through Google Drive.
+
+
+
+\section{Final Evaluation Planning}
+
+\subsection{Evaluation Goals}
+
+Building on the findings from our first evaluation, we aim to assess whether the integrated prototype supports three key tasks: understanding outstanding balances, correcting inaccurate expenses, and scheduling payment reminders.
+
+Using the interactive Shared Ledger prototype, we will examine whether participants can explain what they owe, tell when a proposed change takes effect, and recognize that a reminder has been scheduled. We will also assess the perceived ease of use of the correction process and how comfortable participants would feel scheduling a reminder for a friend.
+
+\subsection{Participants and Procedure}
+
+We will recruit about 20 people who have shared expenses with friends, roommates, or classmates. Each of our five team members will aim to recruit four participants through class or personal contacts. People who usually split bills manually are eligible. Before distributing the survey, we will ask one person to try it on their own device. We will use this pilot to check the instructions and timing and keep the pilot response separate from the study results.
+
+Participants will open the \href{https://docs.google.com/forms/d/e/1FAIpQLSfptxl1VtUF2lWaAKIKHESx567r8MbWbM7X5srSDJqTBPJRPQ/viewform}{Google survey} and the \href{https://test.lanzhounoodlesmtl.com/}{hosted Shared Ledger prototype} in separate browser tabs. The prototype opens directly in a browser without a download or installation. We expect setup to take about one minute, the three tasks six minutes, and the questions three minutes. Everyone will follow the same Chicago Weekend scenario. We will offer the narrated walkthrough after submission so participants can interpret the screens for themselves on their first attempt.
+
+\subsection{Tasks and Measures}
+
+Participants will start as Alex Kim and open the balance breakdown with Sam Patel. They will inspect the dinner receipt and identify how Alex's \$27 dinner share and \$15 parking credit produce the \$12 balance. Next, they will learn that Jordan missed dinner. As Alex, they will propose dividing the bill equally among the three people who attended. Immediately after submission, they will answer a question about which split is in effect. They will then use View as to switch to Sam, review the proposed amounts, and approve the change.
+
+For the final task, participants will stay as Sam, open the reminder for Alex, and review its recipient, amount, and related expenses. They will select In 1 day and choose Schedule reminder. The task ends on that screen. The survey will ask what the interface displayed after they saved the reminder.
+
+The nine questions include one comprehension check per task, one question about the last step completed, and three five-point ratings covering ease of correcting the split, comfort with scheduling the reminder, and overall ease of use. Two short written questions ask what helped or confused participants and what they would change. Participants who stop early can still report their experience. Appendix~\ref{app:shared-ledger-survey} contains the full task script and response options.
+
+\subsection{Analysis}
+
+For each comprehension question, we will report the number and percentage of correct answers among participants who reached the relevant screen. Responses indicating uncertainty will be included in the denominator but will not be counted as correct answers. We will also report separately the number of participants who were unsure and those who did not reach the screen.
+
+The last-step question will help us assess participants' self-reported task progress, including how many successfully scheduled the reminder. For each five-point rating, we will report the response counts, median, and interquartile range. We will exclude ``did not try'' and ``did not see'' responses from the rating calculations. Descriptive statistics are appropriate for this evaluation of a single final design.
+
+Two team members will group written responses by task, compare the themes they identify, and discuss differences. We will count each respondent once per theme and use brief anonymous examples to explain the ratings. For example, participants might understand that a change needs Sam's approval but still find the correction difficult. Their comments can help us locate the difficulty in entering the amounts, submitting the proposal, or finding it for review.
+
+\subsection{Limitations}
+
+This evaluation has several limitations. Convenience sampling may limit the generalizability of the findings. Since participants follow guided tasks and report their own progress, the results primarily reflect their understanding of the interface and perceived ease of use rather than independently observed task performance.
+
+Switching between simulated users may also differ from how people interact when settling expenses with friends in real situations. The evaluation focuses on the three selected tasks rather than assessing every possible interaction supported by the prototype.
+
+
+\section{Final Evaluation Results}
+\subsection{Participants and procedure}
+
+Our five team members invited friends to try the Shared Ledger prototype. We received 20 survey submissions from December 7 to 9, 2026, and used all of them in our analysis. Everyone answered the seven closed-ended questions. Sixteen people answered the question about where they hesitated or what helped, and eight answered the optional question about possible changes.
+
+Everyone followed the same Chicago Weekend scenario. First, they acted as Alex, checked the balance with Sam, and proposed a correction because Jordan had missed dinner. We then asked which split applied immediately after submitting the proposal. Next, they switched to Sam to approve the correction and schedule a reminder for Alex one day later. People could submit the survey even if they stopped before finishing. The raw survey export is included in the \hyperref[app:final-raw-responses]{Excel appendix}.
+
+\subsection{What respondents understood}
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{.38\linewidth}cccc@{}}
+\toprule
+Comprehension check & \shortstack{Correct /\\reached} & Correct & Unsure & \shortstack{Did not\\reach} \\
+\midrule
+How parking affected the balance & 19/20 & 95.0\% & 0 & 0 \\
+Which split applied before approval & 11/19 & 57.9\% & 3 & 1 \\
+What appeared after saving a reminder & 12/15 & 80.0\% & 2 & 5 \\
+\bottomrule
+\end{tabular}
+\caption{``Reached'' excludes only respondents who selected ``I did not reach this screen.'' Unsure answers are included in the denominator.}
+\label{tab:shared-ledger-final-1}
+\end{table}
+
+The balance breakdown was the easiest part to understand. Nineteen respondents correctly answered that the \$15 parking credit reduced Alex's \$27 dinner share to \$12. One chose the dinner share without subtracting the credit.
+
+The approval step caused more confusion. Of the 19 respondents who reported reaching it, 11 understood that the original four-way split still applied. Five thought the proposed three-way split was already active, and three were unsure. Those five answers suggest that showing the proposed amounts did not make it clear enough that Sam still needed to approve them.
+
+\subsection{Completion and ratings}
+
+Thirteen respondents (65\%) reported scheduling the reminder for one day later. Three stopped after approving the correction as Sam. Three others stopped at different points: the reminder preview, submitting Alex's correction, and the balance breakdown. One person could not open the prototype. Of the 13 who reported scheduling the reminder, 12 identified the saved date and time. One thought the reminder had already been sent.
+
+The confirmation results show both a navigation problem and a comprehension problem. Five people said they never reached the confirmation screen. Among the 15 who did, 12 recognized the scheduled date and time, two were unsure, and one interpreted it as an immediate send. That gives us 80\% correct among those who reached the screen, but 60\% across all submissions. Both matter: people need to find the screen before they can understand its feedback.
+
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{.33\linewidth}cccc@{}}
+\toprule
+Rating & Valid n & Median & \shortstack{25th--75th\\percentile} & Rated 4 or 5 \\
+\midrule
+Ease of correcting the split & 19 & 4 & 2.5--5 & 12/19 (63\%) \\
+Comfort scheduling a reminder & 19 & 4 & 3--5 & 13/19 (68\%) \\
+Overall ease of attempted steps & 20 & 4 & 3--5 & 13/20 (65\%) \\
+\bottomrule
+\end{tabular}
+\caption{Ratings range from 1 to 5, with higher scores indicating greater ease or comfort. Quartiles use inclusive linear interpolation.}
+\label{tab:shared-ledger-final-2}
+\end{table}
+
+All three ratings had a median of 4, corresponding to ``somewhat easy'' or ``somewhat comfortable.'' Correcting the split received the widest range of ratings. Nine people found it very easy, three somewhat easy, two neutral, and five somewhat or very difficult. One selected ``I did not try this task.'' For the reminder, 13 of the 19 valid responses indicated comfort and six were neutral. Nobody reported discomfort, although one person selected ``I did not see the reminder.''
+
+For overall ease, 13 respondents rated their attempted steps somewhat or very easy, three were neutral, and four found them somewhat difficult. However, Q7 asked about whichever steps each person had tried. Someone who stopped before scheduling could still give a positive rating. We used descriptive statistics to summarize this evaluation because everyone tested the same prototype.
+
+\subsection{What the written responses added}
+
+After excluding one ``N/A'' response from each open-ended question, we had 15 substantive comments for Q8 and seven for Q9, from 15 distinct submissions. We grouped comments by the interaction they described. Each respondent counted once per theme across both questions, and a comment could belong to more than one theme. These counts come from one coding pass.
+
+Four respondents mentioned difficulty finding a feature. One looked for editing and reminders in the bottom navigation and stopped without finding the reminder. Another approved the correction as Sam but expected the reminder under ``Expense'' or ``Settle Up.'' Three commented on the reminder preview or confirmation. One said that seeing the recipient, amount, and expenses together made them more confident about scheduling. This suggests that we should keep the preview but test a more direct route to it from the approved expense.
+
+Four respondents discussed requests or approval status. One chose the correct four-way split but still wrote that they were unsure whether submitting the correction changed the balance. Another found the current and proposed columns helpful for understanding approval. Four respondents discussed editing or checking shares. Entering \$0.00 reassured one person who did not know how to exclude Jordan. Another wanted to remove Jordan directly and have the remaining shares recalculated automatically.
+
+\subsection{Design implications and study limits}
+
+The pending correction needs a clearer explanation of what everyone currently owes. We could test a heading such as ``Pending Sam's approval'' while keeping the active split visible beside the proposal. This responds directly to the confusion in Q2. For equal splits, letting users select who attended could also avoid entering a zero and manually recalculating the other three shares. These are changes to test in the next iteration.
+
+Our participants were friends, so this was a convenience sample. The survey also named controls such as ``Edit split'' and ``Remind Alex,'' and progress was self-reported. The completion results therefore describe a guided scenario. In a follow-up, we would ask participants to correct the bill and schedule a reminder without naming the controls, so we could observe where they look first.
+
+\section{Individual Reflections}
+\subsection{Yue Lu}
+
+\textbf{Individual Contributions}
+
+Throughout the project, I actively participated in needfinding and brainstorming discussions, contributing to the identification of user problems and the development of potential design solutions. I was also responsible for consolidating the project content for the first two check-ins, organizing individual contributions into cohesive reports. After the second survey, I conducted the evaluation analysis, including quantitative statistical testing and qualitative analysis of participant feedback. These findings helped inform the refinement and integration of our design alternatives into the final prototype. Besides, I also prepared and recorded the final prototype demonstration video, presenting the integrated features and explaining how the design addressed our evaluation findings.
+
+\textbf{Teammates' Contributions}
+
+During the initial stage of the project, Xing and Zihan collected extensive information about Splitwise, which provided valuable insights and helped guide our early team discussions. Xing, Jiayi, and Zilin were responsible for designing and conducting surveys at three different stages of the project. Each team member also contributed to planning and analysis across different check-ins, allowing responsibilities to be distributed throughout the project. Zihan was responsible for implementing and refining the prototypes based on our team discussions and feedback from each meeting. Additionally, all team members actively participated in discussions and brainstorming during every meeting, contributing their ideas and perspectives.
+
+\textbf{Overall Reflection}
+
+I particularly appreciated how we integrated three initial alternatives into a unified prototype based on user feedback. With more time, I would have liked to improve the learnability of Alternative 2, making the change request and approval process more intuitive for first-time users. I wish I had better understood the connections between needfinding, prototyping, and evaluation before starting the project. Establishing evaluation criteria earlier could have helped us develop more focused survey questions.
+
+\subsection{Jiayi Chen}
+
+Throughout the project, I actively participated in group discussions and contributed to the design process at different stages. During the initial needfinding stage, I was responsible for conducting the heuristic evaluation. I also wrote the Initial Prototyping section, explaining the design rationale and relevant HCI principles behind the three alternatives. In the first round of evaluation, I designed the survey and helped collect feedback. Based on the evaluation results, I proposed redesigning the change request workflow to allow users to directly edit the proposed expense split. I was also responsible for writing the Second Iteration Planning section, explaining our design decisions and plans for further improvements.
+
+All team members actively participated in discussions and completed their assigned tasks on time for each check-in. Zihan Zheng was responsible for creating prototypes and translating our design ideas into interactive interfaces. He also wrote the Final Prototype section of the report. Yue Lu effectively presented the evaluation results and recorded a demonstration video of the final prototype. She also helped organize and format the final project report. Xing Wu consistently helped summarize the meeting discussions and organize our brainstorming ideas into the project report. She was also responsible for creating the initial needfinding survey and analyzing its results. Zilin Xu conducted the product review analysis, created the survey for the second evaluation, and analyzed its results.
+
+Overall, I was very satisfied with our teamwork. We held meetings every week to review project progress, discuss design decisions, and assign tasks for the next check-in. Everyone actively participated, which helped the project progress smoothly.
+
+One area we could have improved was paying more attention to user interaction effort during the initial design stage. I wish I had understood before starting this project that even if a feature meets users' actual needs, its practical value may still be limited if the interaction process is too complex. Through this project, I gained a better understanding of the importance of iterative design and how to balance functionality and usability through user feedback.
+
+\subsection{Zihan Zheng}
+
+\textbf{Individual Contributions}
+
+Throughout the project, I actively participated in group discussions, needfinding, and brainstorming. During the initial stage, I investigated the existing features and limitations of Splitwise to support our design discussions. My primary responsibility was developing and refining the prototypes throughout different stages of the project. Based on our team discussions and evaluation results, I translated our design ideas into interactive interfaces and integrated the three design alternatives into a unified high-fidelity prototype. I was also responsible for writing the Final Prototype section of the report, explaining the implemented features, interaction workflows, and design decisions.
+
+\textbf{Teammates' Contributions}
+
+All team members actively contributed to the project. Xing Wu conducted the initial needfinding survey and helped organize our meeting discussions. Jiayi Chen conducted the heuristic evaluation, designed the first evaluation survey, and contributed to refining the design alternatives. Zilin Xu conducted the product review analysis and was responsible for the second evaluation survey and its analysis. Yue Lu conducted evaluation analysis, helped organize the project reports, and recorded the final prototype demonstration video. Their contributions and feedback helped guide my prototype development throughout the project.
+
+\textbf{Overall Reflection}
+
+What I appreciated most about this project was the iterative design process. Developing an interactive prototype helped me realize that a design idea that seems reasonable during discussion may not necessarily provide an intuitive user experience when implemented. Through user feedback and repeated refinement, I gained a better understanding of how to translate user needs into practical interaction designs.
+
+If we had more time, I would have liked to conduct additional usability testing with the interactive prototype, particularly to identify unnecessary steps and potential confusion in the interaction workflows. Before starting this project, I wish I had better understood the importance of considering usability alongside functionality from the beginning, rather than focusing primarily on implementing the proposed features.
+
+\subsection{Xing Wu}
+
+My main responsibility was conducting the initial needfinding survey, from study planning and questionnaire design to results analysis. I found that many settlement problems occurred before payment, which broadened our research focus and informed our three design alternatives. Throughout the project, I actively participated in team discussions, reviewed designs and deliverables, and helped move the project forward.
+
+Jiayi Chen conducted the heuristic evaluation, designed our first evaluation survey, and wrote the initial prototyping and second iteration planning sections. Her active questioning, constructive feedback, and valuable insights helped us refine ideas, improve designs, and coordinate our work. Yue Lu integrated our project reports, conducted the quantitative and qualitative analysis of our first evaluation to guide design improvements, and prepared and recorded a video clearly demonstrating our final prototype. Zihan Zheng investigated Splitwise's features and led prototype development, turning our ideas into working interfaces, refining them based on feedback, and integrating the three designs into one interactive prototype. He also documented the final prototype and its design rationale. Zilin Xu analyzed product reviews, designed our final evaluation survey, and analyzed its results, helping us understand user concerns and identify areas for further improvement. Everyone actively participated in discussions, brainstorming, and reviews, shared ideas, supported each other, and made important design decisions together.
+
+I really enjoyed working with this team. Everyone was actively involved, and our weekly meetings helped us stay organized, review each other's work, and discuss design issues. This project made me think more about the limitations of user research and iterative design. Research findings depend on who we study, and knowing what users need does not always tell us how much extra effort they will accept. A change that solves one problem can introduce another. Had I understood this earlier, I would have paid more attention to design trade-offs in survey design, brainstorming, and evaluation. Given our limited time and research resources, we could not fully understand every user's needs or thoroughly test every design change. Still, I think we made good use of our resources, and I am happy with what we accomplished as a team.
+
+
+
+\clearpage
+\subsection{Zilin Xu}
+\textbf{Individual Contributions}
+
+During needfinding, I analyzed Splitwise product reviews to see what problems people encountered when sharing expenses. For the second check-in, I wrote the Initial Brainstorming Plan. It outlined how we would come up with ideas individually, give everyone a chance to explain them, and develop suggestions together before selecting prototypes. I also contacted the course staff on Ed Discussion when our team was unsure how different the three alternatives needed to be. Later, I checked the third check-in draft for consistency with our earlier work.
+
+I spent the most time on the final evaluation. I designed the survey around checking a balance, proposing a correction, and scheduling a reminder. After collecting the responses, I analyzed all 20 submissions, wrote the Final Evaluation Results, and organized the raw responses for the appendix.
+
+\textbf{Teammates’ Contributions}
+
+Xing Wu designed the initial needfinding survey and analyzed the responses. Jiayi Chen conducted the heuristic evaluation of Splitwise and designed the survey for our first prototype evaluation. She also wrote about the reasoning behind our initial prototypes and helped plan the second iteration.
+
+Zihan Zheng wrote the introduction for the first check-in and handled the prototype code throughout the project. He built working versions of the alternatives we discussed and later combined them into the final prototype. Yue Lu put together the needfinding plan and results, reviewed and submitted our first two check-ins, analyzed the first prototype evaluation feedback, and recorded the final walkthrough.
+
+All five of us attended every meeting. The workload shifted between check-ins. When someone had less to do in one round, they usually took on more in a later one.
+
+\textbf{Overall Reflection}
+
+The final evaluation made me more careful about interpreting usability results. Thirteen people reported scheduling the reminder, and twelve of them correctly identified the saved date and time. Those numbers looked encouraging. But one respondent said they searched the bottom navigation and never found the reminder. Their comment showed a problem that the confirmation results alone could not explain: people could understand the confirmation once they reached it and still struggle to find the feature.
+
+We discussed findings like this in our weekly meetings, which helped me think through what the results actually supported. If I repeated the evaluation, I would ask participants to “remind Alex tomorrow” and watch where they looked first. Our survey named the “Remind Alex” button. That made the task instructions clearer, but it also meant we learned less about whether people could find the feature on their own.
+
+\clearpage
+\section{Appendix}\label{appendix}
+\appendix
+\input{survey_appendix}
+\input{heuristic_appendix}
+\input{review_appendix}
+
+
+\section{Additional Prototype Screenshots}
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=9cm]{Figures/change_request_before.png}
+	\caption{Change Request Form}
+	\label{fig:change_request_before.png}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[height=9cm]{Figures/payment_reminder_after.png}
+	\caption{Scheduled Payment Reminder}
+	\label{fig:payment_reminder_after.png}
+\end{figure}
+
+\section{Raw Survey And Responses}
+\href{https://github.com/ZihanZheng2000/Group-Project/blob/main/Shared%20Expense%20App%20Design%20Evaluation%20Survey.xlsx}{Shared Expense App Design Evaluation Survey}
+
+\section{Final Prototype Walkthrough}
+\label{app:final-prototype-walkthrough}
+The following steps can be used to try the main interactions. The demo uses fictional people and simulated transactions.
+
+\subsection{Task 1: Understand the Amount Owed}
+
+Start as Alex Kim in Chicago Weekend. Select View breakdown on the \$12 balance with Sam. Check the \$27 dinner share and the \$15 parking credit. Expand Dinner in Chicago to view the receipt and split. Alternatively, return to the group page, select Dinner in Chicago under Recent activity, and open View breakdown.
+
+\subsection{Task 2: Correct the Dinner Split}
+
+As Alex, open Dinner in Chicago and select Edit split. Enter \$36 for Alex, Sam, and Maya, and \$0 for Jordan. Select Submit to Sam. Check that the original balance remains \$12 while the request is pending. Switch to Sam using View as and select Review split in Recent activity. Compare the amounts and select Approve. Switch back to Alex and check that his balance with Sam is now \$21. To test the other outcome, reset the demo, repeat the request, and select Decline instead. The balance should remain \$12.
+
+To try direct editing, open the dinner as Sam and select Edit split, then Save split after entering valid amounts. The parking expense can also be edited directly by Alex or proposed for approval by Sam. Reset the demo before continuing if these changes alter the example balance.
+
+\subsection{Task 3: Follow Up and Confirm a Transfer}
+
+After approving the dinner correction, stay as Sam and select Remind Alex. Choose Immediately and confirm the reminder. Switch to Alex, select I already paid under Your reply, and submit the prefilled \$21 transfer report. Switch to Sam and check the report against the simulated bank activity. Select Confirm receipt. Verify that the balance is \$0 and that one new payment appears in Payment history.
+
+To explore other paths, reset the demo and repeat the setup. Try a scheduled reminder, edit or cancel it, or reply with I'll pay later or I have a question about the amount. To test error recovery, report an incorrect transfer amount or date and check that Sam cannot confirm the mismatched transfer. Correct the report as Alex before trying again.
+
+
+\section{Final Prototype Evaluation Survey}\label{app:shared-ledger-survey}
+
+\href{https://docs.google.com/forms/d/e/1FAIpQLSfptxl1VtUF2lWaAKIKHESx567r8MbWbM7X5srSDJqTBPJRPQ/viewform}{Open the participant survey.}
+
+Please allow about ten minutes. You will use a fictional trip in Shared Ledger to check a balance, correct a dinner split, and schedule a reminder. You can submit your answers even if you get stuck.
+
+\href{https://test.lanzhounoodlesmtl.com/}{Open Shared Ledger.}
+
+Open the prototype in a new browser tab and keep this survey open. Start in Chicago Weekend as Alex Kim. If you have used the demo before, choose Account, then Reset demo. Use View as when the instructions ask you to change roles. You can refer to the prototype while answering.
+
+\subsection*{Task 1. Check Alex's starting balance}
+
+As Alex, open the breakdown of your balance with Sam Patel. Expand Dinner in Chicago to see the receipt and your share. Check how dinner and parking each affect the amount you owe.
+
+\textbf{1. Which description explains Alex's starting balance with Sam?} Alex owed his share of dinner plus his share of parking. / Alex owed his share of dinner minus a credit for parking. / Alex owed his share of dinner only. / I could not tell. / I did not reach this screen.
+
+\subsection*{Task 2. Correct the dinner split}
+
+Jordan missed Dinner in Chicago. As Alex, open the dinner expense, choose Edit split, and propose dividing the whole bill equally among the three people who attended. Submit your proposal to Sam. Answer question 2 before switching roles.
+
+\textbf{2. Immediately after Alex submitted the proposal, which dinner split was in effect for the group?} The original split among four people. / The proposed split among three people. / There was no active split for this expense. / I could not tell. / I did not reach this screen.
+
+Close the expense details and use View as to switch to Sam Patel, who paid for dinner. Review Alex's proposed amounts and approve the change. Close the expense details and stay as Sam for the last task.
+
+\subsection*{Task 3. Schedule a reminder for Alex}
+
+As Sam, open Remind Alex. Check who will receive the reminder, the amount, and the expenses it covers. Select In 1 day and choose Schedule reminder. Stop here and look at the screen before answering question 3.
+
+\textbf{3. What did the app show immediately after you saved the reminder?} A message saying the reminder had already been sent. / The reminder setup form with no scheduled time shown. / A scheduled date and time for the reminder. / I could not tell. / I did not reach this screen.
+
+\textbf{4. Which was the last step you completed?} I could not open the prototype. / I opened it but did not find the balance breakdown. / I viewed the balance breakdown. / I submitted the corrected dinner split as Alex. / I approved the correction as Sam. / I opened the reminder preview for Alex. / I scheduled Alex's reminder for one day later.
+
+\textbf{5. How easy or difficult was it to get the incorrect dinner split corrected?} Very difficult / Somewhat difficult / Neither easy nor difficult / Somewhat easy / Very easy / I did not try this task
+
+\textbf{6. How comfortable or uncomfortable would you feel scheduling a reminder like this for a friend who owed you money?} Very uncomfortable / Somewhat uncomfortable / Neither comfortable nor uncomfortable / Somewhat comfortable / Very comfortable / I did not see the reminder
+
+\textbf{7. Overall, how easy or difficult were the steps you tried in Shared Ledger?} Very difficult / Somewhat difficult / Neither easy nor difficult / Somewhat easy / Very easy / I did not try any part of the task
+
+\textbf{8. Describe one moment when you hesitated. What did you expect to happen? If the steps felt clear, describe one thing on the screen that helped you know what to do.} Short written answer. If you could not open the prototype, describe what happened when you tried.
+
+\textbf{9. If you could change one thing before using Shared Ledger with friends, what would you change and why?} Optional short written answer.
 
 
 
 
 % Each Check-in is a standalone LaTeX document and is not included here.
+\clearpage
+\section{Final Evaluation: Raw Survey Responses}\label{app:final-raw-responses}
+The workbook contains all 20 submissions in export order, including timestamps, the original response text for Q1--Q9, and the full wording of the questions. R01--R20 identify the submission rows.
+\noindent\textattachfile[description={Final evaluation survey responses},color={0 0 0}]{Appendix_Raw_Survey_Responses.xlsx}{\textbf{Open the Excel appendix}}. If your PDF viewer does not open attachments, use the attachments panel of a desktop PDF reader or open \nolinkurl{Appendix_Raw_Survey_Responses.xlsx} in the Overleaf project.
+\subsection*{Closed-ended responses (Q1--Q7)}
+Each entry is the position of the selected option, starting at 1. For the response options in order, see Appendix~\ref{app:shared-ledger-survey}.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+ID & Q1 & Q2 & Q3 & Q4 & Q5 & Q6 & Q7 \\ \midrule
+R01 & 2 & 1 & 3 & 7 & 5 & 4 & 5 \\
+R02 & 2 & 2 & 5 & 5 & 4 & 6 & 4 \\
+R03 & 2 & 2 & 3 & 7 & 5 & 5 & 4 \\
+R04 & 2 & 2 & 1 & 7 & 3 & 5 & 4 \\
+R05 & 2 & 2 & 3 & 7 & 6 & 5 & 4 \\
+R06 & 2 & 4 & 5 & 1 & 1 & 3 & 2 \\
+R07 & 3 & 2 & 3 & 7 & 2 & 4 & 3 \\
+R08 & 2 & 1 & 3 & 7 & 5 & 4 & 5 \\
+R09 & 2 & 1 & 3 & 7 & 5 & 5 & 5 \\
+R10 & 2 & 1 & 3 & 7 & 5 & 4 & 5 \\
+R11 & 2 & 1 & 3 & 7 & 5 & 5 & 5 \\
+R12 & 2 & 1 & 3 & 7 & 5 & 5 & 5 \\
+R13 & 2 & 1 & 3 & 7 & 5 & 5 & 5 \\
+R14 & 2 & 1 & 3 & 7 & 4 & 3 & 3 \\
+R15 & 2 & 5 & 5 & 5 & 2 & 3 & 2 \\
+R16 & 2 & 1 & 3 & 7 & 5 & 4 & 4 \\
+R17 & 2 & 4 & 4 & 5 & 1 & 3 & 2 \\
+R18 & 2 & 1 & 4 & 3 & 3 & 3 & 3 \\
+R19 & 2 & 4 & 5 & 4 & 2 & 3 & 2 \\
+R20 & 2 & 1 & 5 & 6 & 4 & 4 & 4 \\
+\bottomrule\end{tabular}
+\end{center}
+\subsection*{Written responses (Q8 and Q9)}
+Q8 asks about hesitation or a helpful detail. Q9 asks what the respondent would change. Blank answers are omitted below. An explicit N/A is reproduced as entered.
+\noindent\textbf{R01, Q8.} I liked that I could review the recipient, amount, and expense details before scheduling the reminder. It helped me feel more confident about sending it.\par\smallskip
+\noindent\textbf{R02, Q8.} I had a hard time finding both the edit expense screen and the reminder screen. I didn't see an obvious option on the bottom bar for either, and I actually never found the screen to send a reminder. I think some functions need to be made more obvious.\par\smallskip
+\noindent\textbf{R02, Q9.} I would add a way to see things by expense, rather than by friend.\par\smallskip
+\noindent\textbf{R03, Q8.} N/A\par\smallskip
+\noindent\textbf{R03, Q9.} N/A\par\smallskip
+\noindent\textbf{R04, Q8.} I think the request process could be clearer, as I initially didn't realize that the ``Edit'' option allowed me to submit a request to modify an expense.\par\smallskip
+\noindent\textbf{R06, Q8.} I feel confused,when trying to use the user interface to find where the plan is.\par\smallskip
+\noindent\textbf{R06, Q9.} Get a easier way?\par\smallskip
+\noindent\textbf{R07, Q8.} For editing splits, I wish I could just remove Jordan instead of having to enter her amount as 0. If you already added a way to remove her, I could not tell.\par\smallskip
+\noindent\textbf{R07, Q9.} I think Edit expense and Edit split should be on the same menu isntead of having two separate buttons to edit.\par\smallskip
+\noindent\textbf{R08, Q8.} The \$27 dinner share and \$15 parking credit explained the \$12 as soon as I opened the breakdown.\par\smallskip
+\noindent\textbf{R09, Q8.} The receipt had the names right beside the amounts. I could see who was included at a glance.\par\smallskip
+\noindent\textbf{R10, Q8.} Seeing a separate approval step made it clear why the original split was still there.\par\smallskip
+\noindent\textbf{R11, Q8.} Once Jordan's share was zero, the three \$36 amounts were easy to check.\par\smallskip
+\noindent\textbf{R12, Q8.} I recognized the right reminder from Alex's name and the amount in the preview.\par\smallskip
+\noindent\textbf{R13, Q8.} I used the scheduled time to double-check that the reminder would go out tomorrow.\par\smallskip
+\noindent\textbf{R14, Q8.} I was a little confused about whether the balance would change immediately after submitting the new split or only after Sam approved it.\par\smallskip
+\noindent\textbf{R14, Q9.} I would make the pending approval status more visible, so everyone can easily tell if a change has been approved or not.\par\smallskip
+\noindent\textbf{R15, Q8.} The reminder button is buried in the "Group" section, making it difficult to find. I would have expected it to be under "Expense" or "Settle Up," where it would be more intuitive and easier to access.\par\smallskip
+\noindent\textbf{R15, Q9.} It would be helpful to have a guided tour of the app. It's a very powerful tool with lots of useful features, but I sometimes find myself getting lost while navigating it. A quick walkthrough would make the app much easier to use.\par\smallskip
+\noindent\textbf{R16, Q8.} I felt a bit hesitant when trying to edit the split to be 3 people instead of 4. I expected it to work, and it did. But the "Enter \$0.00 for anyone who owes nothing for this expense." helped ease my tension a lot.\par\smallskip
+\noindent\textbf{R16, Q9.} I wouldn't change anything in particular! I think most of the features I tested are well-done.\par\smallskip
+\noindent\textbf{R20, Q8.} The split editor required four amounts. The current and proposed columns made it clear what would change after Sam approved.\par\smallskip
+\noindent\textbf{R20, Q9.} Let me remove someone from an equal split. Recalculate the other shares automatically.\par\smallskip
+
 \end{document}
