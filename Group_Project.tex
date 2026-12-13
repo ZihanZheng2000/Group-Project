@@ -4,6 +4,7 @@
 \usepackage{longtable}
 \usepackage{float}
 \usepackage{attachfile2}
+\addbibresource{references.bib}
 
 
 
@@ -82,7 +83,7 @@ Classmates and personal contacts form a convenience sample. Recalling one or mor
 
 \subsection{Heuristic Evaluation of an Existing Interface}
 
-We will conduct a heuristic evaluation of Splitwise, focusing on reviewing shared expenses, settling balances, and recording payments. The evaluation will apply Nielsen's usability heuristics, including visibility of system status, consistency and standards, user control and freedom, error prevention, and recognition rather than recall. We will document the usability issues we encounter throughout the tasks and include detailed descriptions and relevant heuristics.
+We will conduct a heuristic evaluation of Splitwise, focusing on reviewing shared expenses, settling balances, and recording payments. The evaluation will apply Nielsen's usability heuristics \citep{nielsen1994heuristics}, including visibility of system status, consistency and standards, user control and freedom, error prevention, and recognition rather than recall. We will document the usability issues we encounter throughout the tasks and include detailed descriptions and relevant heuristics.
 
 One potential bias is confirmation bias because evaluators may focus on issues that are in line with their expectations. To reduce this bias, we will evaluate the entire task flow using the selected heuristics.
 
@@ -99,9 +100,9 @@ We will look at positive experiences as well as complaints. These reviews are se
 % Add findings after completing the needfinding activities.
 \subsection{Survey Results}\label{survey-results}
 
-We used a survey to learn how friends settle several shared expenses after an activity. We asked how they put together the expense list, understand what they owe, pay each other, and decide when they are finished. We planned to collect about 20 eligible responses. By November 14, 2026, we had 21. All 21 answered "Yes" to the screening question and answered Questions 2--13, so we met our target. The two optional written questions each received seven entries. Three answers to Question 14 and two to Question 15 described a specific difficulty. The final report should add the actual recruitment channels, pilot process, and completion time so we can compare what happened with the plan.
+We used a survey to learn how friends settle several shared expenses after an activity. We asked how they put together the expense list, understand what they owe, pay each other, and decide when they are finished. We planned to collect about 20 eligible responses. By November 14, 2026, we had 21. All 21 answered "Yes" to the screening question and answered Questions 2--13, so we met our target. The two optional written questions each received seven entries. Three answers to Question 14 and two to Question 15 described a specific difficulty. Most respondents were recruited through team members' friends and relatives. Pilot testing and actual completion times were not documented in the available study records.
 
-The table groups the main findings by part of the settling-up task. Question numbers point to the full survey and response summary in the appendix. Participants could recall one or more qualifying experiences from the past year. Each count means that many people remembered a situation happening at least once.
+The table groups the main findings by part of the settling-up task. Question numbers point to the full survey and response summary in Appendix~\ref{app:needfinding-survey}. Participants could recall one or more qualifying experiences from the past year. Each count means that many people remembered a situation happening at least once.
 
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
@@ -245,7 +246,7 @@ Our needfinding results showed that users had difficulty understanding how their
 
 If the total balance between two users is made up of multiple expenses, users can click "View Breakdown" on the balance page to view all the expenses that make up the total balance. Each expense can also be expanded to view the details without leaving the current page.
 
-To avoid showing too much information at once, the main page only displays a summary, and detailed information is shown only when users need it. This follows the HCI principles of recognition rather than recall and simplicity. It helps users understand the total balance without requiring them to search through multiple expenses.
+To avoid showing too much information at once, the main page only displays a summary, and detailed information is shown only when users need it. This follows the HCI principles of recognition rather than recall and simplicity \citep{nielsen1994heuristics}. It helps users understand the total balance without requiring them to search through multiple expenses.
 \begin{figure}[H]
     \centering
     \includegraphics[height=6cm,keepaspectratio]
@@ -267,7 +268,7 @@ Our heuristic evaluation found that users could modify or delete payment records
 
 For payment records, modifications or deletions require confirmation from both the payer and the recipient. Other group members cannot directly modify or delete them, but if any errors are found, they can submit a change request. Once a change is approved, the affected members can see their updated balances.
 
-The prototype shows the process of submitting a request, reviewing the proposed change, and displaying the approval status. This design follows the HCI principles of error prevention and user control and freedom by reducing unexpected changes while still allowing other users to correct mistakes.
+The prototype shows the process of submitting a request, reviewing the proposed change, and displaying the approval status. This design follows the HCI principles of error prevention and user control and freedom \citep{nielsen1994heuristics} by reducing unexpected changes while still allowing other users to correct mistakes.
 
 \begin{figure}[H]
 	\centering
@@ -287,7 +288,7 @@ The prototype shows the process of submitting a request, reviewing the proposed 
 Our survey results showed that some users struggled with reminding others about unpaid expenses and  waiting for a response. The third prototype focuses on reminders settings rather than implementing the full two-way conversation proposed during brainstorming. Expense creators can set reminders for unpaid balances, choosing from preset options of 1 day, 3 days, 5 days, or 30 days, or setting a custom interval.  Users can view, modify, or cancel reminders, which automatically stop when a payment is marked as completed.
 
 
-This design reduces the need for users to manually send reminders and makes it easier for everyone to track unpaid balances. The design supports visibility of system status and user control by making reminder settings and payment status clear.
+This design reduces the need for users to manually send reminders and makes it easier for everyone to track unpaid balances. The design supports visibility of system status and user control \citep{nielsen1994heuristics} by making reminder settings and payment status clear.
 
 \begin{figure}[H]
 	\centering
@@ -311,7 +312,7 @@ After collecting the responses, we will summarize the ratings for each prototype
 \section{Evaluation Result}
 \subsection{Participants and Procedure}
 Participants were recruited through convenience sampling, with team members distributing the online survey to friends and classmates. Of the 20 participants, 19 (95\%) had previous expense-sharing experience, including eight who had used Splitwise, four who had used other expense-splitting applications, and seven who had split expenses manually. Fourteen participants (70\%) reported sharing expenses at least once a month.
-Participants reviewed all three alternatives through the scenarios and prototype screenshots provided in the survey. Each alternative was evaluated based on perceived usefulness, ease of understanding, ease of use, and likelihood of use. Participants also answered alternative-specific questions, provided open-ended feedback, and identified the most useful and easiest-to-use alternatives.The evaluation survey and anonymized responses are provided in the Appendix.
+Participants reviewed all three alternatives through the scenarios and prototype screenshots provided in the survey. Each alternative was evaluated based on perceived usefulness, ease of understanding, ease of use, and likelihood of use. Participants also answered alternative-specific questions, provided open-ended feedback, and identified the most useful and easiest-to-use alternatives. The evaluation survey and anonymized responses are provided in Appendix~\ref{app:initial-evaluation-survey}.
 
 
 
@@ -339,7 +340,7 @@ Quantitative analyses were conducted in Python using pandas for data preprocessi
     {\footnotesize \textit{Note: Values represent mean (standard deviation), $N=20$.}}
 \end{table}
 
-As shown in Table 1, Alternative 1 received the highest mean ratings for usefulness, ease of understanding, and likelihood of use, suggesting that participants valued understanding how their outstanding balances were calculated. Alternative 3 received the highest ease-of-use rating (M = 4.50, SD = 0.61), indicating that its reminder settings were perceived as straightforward. Alternative 2 scored lowest across all four measures, suggesting that the change request process may introduce additional interaction effort.
+As shown in Table~\ref{tab:mean_ratings}, Alternative 1 received the highest mean ratings for usefulness, ease of understanding, and likelihood of use, suggesting that participants valued understanding how their outstanding balances were calculated. Alternative 3 received the highest ease-of-use rating (M = 4.50, SD = 0.61), indicating that its reminder settings were perceived as straightforward. Alternative 2 scored lowest across all four measures, suggesting that the change request process may introduce additional interaction effort.
 Regarding overall preferences, 70\% selected Alternative 1 as the most useful, followed by Alternative 3 (25\%) and Alternative 2 (5\%). Alternative 3 was considered the easiest to use by 50\% of participants, followed by Alternative 1 (35\%) and Alternative 2 (15\%). These results suggest that perceived usefulness and ease of use do not necessarily lead to the same preference.
 The alternative-specific questions also received positive responses. For Alternative 1, 80\% found it easy to identify where the total balance came from. For Alternative 2, 80\% considered the change request process clear. For Alternative 3, 80\% felt comfortable using reminders to follow up with a friend.
 
@@ -367,7 +368,7 @@ Since the same participants evaluated all three alternatives using ordinal ratin
     {\footnotesize \textit{Note: Bold values indicate significance after Holm correction ($\alpha=0.05$).}}
 \end{table}
 
-As shown in Table 2, statistically significant differences were found in usefulness, ease of use, and likelihood of use, but not in ease of understanding.
+As shown in Table~\ref{tab:friedman}, statistically significant differences were found in usefulness, ease of use, and likelihood of use, but not in ease of understanding.
 For the three significant measures, post-hoc Wilcoxon signed-rank tests were conducted to identify which pairs of alternatives differed. Holm correction was applied to the three pairwise comparisons within each measure.
 
 
@@ -438,7 +439,7 @@ Alternative 2 will require the most extensive changes. Participants valued the a
 
 We plan to allow users to directly edit the proposed expense split and submit the revised version for approval. This approach should make it easier to communicate and review the proposed changes while maintaining control over expense changes.
 
-By using direct manipulation while retaining the approval mechanism, we hope to reduce the cognitive load for both parties and achieve a better balance between efficiency and editing control.
+By using direct manipulation \citep{shneiderman1983direct} while retaining the approval mechanism, we hope to reduce the cognitive load for both parties and achieve a better balance between efficiency and editing control.
 
 For Alternative 3, participants appreciated the convenience of scheduled reminders and their potential to reduce the social discomfort of asking friends for money. We plan to retain the reminder feature while improving its connection with the balance review process, providing more flexible scheduling options, and allowing users to respond to reminders. Since ease of use was a key strength of this alternative, we aim to preserve its simplicity while making payment-related communication more convenient.
 
@@ -472,7 +473,7 @@ We also added a second level of detail. Alex can expand Dinner in Chicago in the
 \label{fig:final-receipt}
 \end{figure}
 
-This follows the idea of progressive disclosure. We show what most people need first and leave the extra information one tap away. It also reduces the gulf of evaluation: Alex can connect the balance shown by the app to the expenses that produced it. We use words such as You owe and Credit along with the amounts, so users do not have to rely only on color to understand what an expense means for their balance.
+This follows the idea of progressive disclosure \citep{nielsen2006progressive}. We show what most people need first and leave the extra information one tap away. It also reduces the gulf of evaluation \citep{norman2013design}: Alex can connect the balance shown by the app to the expenses that produced it. We use words such as You owe and Credit along with the amounts, so users do not have to rely only on color to understand what an expense means for their balance.
 
 \subsection{Fixing an Expense}
 
@@ -640,6 +641,9 @@ The pending correction needs a clearer explanation of what everyone currently ow
 
 Our participants were friends, so this was a convenience sample. The survey also named controls such as ``Edit split'' and ``Remind Alex,'' and progress was self-reported. The completion results therefore describe a guided scenario. In a follow-up, we would ask participants to correct the bill and schedule a reminder without naming the controls, so we could observe where they look first.
 
+\clearpage
+\printbibliography[title={References}]
+\clearpage
 \section{Individual Reflections}
 \subsection{Yue Lu}
 
@@ -655,6 +659,7 @@ During the initial stage of the project, Xing and Zihan collected extensive info
 
 I particularly appreciated how we integrated three initial alternatives into a unified prototype based on user feedback. With more time, I would have liked to improve the learnability of Alternative 2, making the change request and approval process more intuitive for first-time users. I wish I had better understood the connections between needfinding, prototyping, and evaluation before starting the project. Establishing evaluation criteria earlier could have helped us develop more focused survey questions.
 
+\clearpage
 \subsection{Jiayi Chen}
 
 Throughout the project, I actively participated in group discussions and contributed to the design process at different stages. During the initial needfinding stage, I was responsible for conducting the heuristic evaluation. I also wrote the Initial Prototyping section, explaining the design rationale and relevant HCI principles behind the three alternatives. In the first round of evaluation, I designed the survey and helped collect feedback. Based on the evaluation results, I proposed redesigning the change request workflow to allow users to directly edit the proposed expense split. I was also responsible for writing the Second Iteration Planning section, explaining our design decisions and plans for further improvements.
@@ -665,6 +670,7 @@ Overall, I was very satisfied with our teamwork. We held meetings every week to 
 
 One area we could have improved was paying more attention to user interaction effort during the initial design stage. I wish I had understood before starting this project that even if a feature meets users' actual needs, its practical value may still be limited if the interaction process is too complex. Through this project, I gained a better understanding of the importance of iterative design and how to balance functionality and usability through user feedback.
 
+\clearpage
 \subsection{Zihan Zheng}
 
 \textbf{Individual Contributions}
@@ -681,6 +687,7 @@ What I appreciated most about this project was the iterative design process. Dev
 
 If we had more time, I would have liked to conduct additional usability testing with the interactive prototype, particularly to identify unnecessary steps and potential confusion in the interaction workflows. Before starting this project, I wish I had better understood the importance of considering usability alongside functionality from the beginning, rather than focusing primarily on implementing the proposed features.
 
+\clearpage
 \subsection{Xing Wu}
 
 My main responsibility was conducting the initial needfinding survey, from study planning and questionnaire design to results analysis. I found that many settlement problems occurred before payment, which broadened our research focus and informed our three design alternatives. Throughout the project, I actively participated in team discussions, reviewed designs and deliverables, and helped move the project forward.
@@ -693,28 +700,20 @@ I really enjoyed working with this team. Everyone was actively involved, and our
 
 \clearpage
 \subsection{Zilin Xu}
+
 \textbf{Individual Contributions}
 
-During needfinding, I analyzed Splitwise product reviews to see what problems people encountered when sharing expenses. For the second check-in, I wrote the Initial Brainstorming Plan. It outlined how we would come up with ideas individually, give everyone a chance to explain them, and develop suggestions together before selecting prototypes. I also contacted the course staff on Ed Discussion when our team was unsure how different the three alternatives needed to be. Later, I checked the third check-in draft for consistency with our earlier work.
+During needfinding, I analyzed Splitwise product reviews. For the second check-in, I wrote the Initial Brainstorming Plan, covering individual idea generation, group discussion, and prototype selection. I also contacted course staff on Ed Discussion about how different our three alternatives needed to be and checked the third check-in draft for consistency with earlier work. My main responsibility was the final evaluation: I designed the survey around balance checking, correction requests, and payment reminders, analyzed all 20 submissions, wrote the results, and organized the raw responses for the appendix.
 
-I spent the most time on the final evaluation. I designed the survey around checking a balance, proposing a correction, and scheduling a reminder. After collecting the responses, I analyzed all 20 submissions, wrote the Final Evaluation Results, and organized the raw responses for the appendix.
+\textbf{Teammates' Contributions}
 
-\textbf{Teammates’ Contributions}
-
-Xing Wu designed the initial needfinding survey and analyzed the responses. Jiayi Chen conducted the heuristic evaluation of Splitwise and designed the survey for our first prototype evaluation. She also wrote about the reasoning behind our initial prototypes and helped plan the second iteration.
-
-Zihan Zheng wrote the introduction for the first check-in and handled the prototype code throughout the project. He built working versions of the alternatives we discussed and later combined them into the final prototype. Yue Lu put together the needfinding plan and results, reviewed and submitted our first two check-ins, analyzed the first prototype evaluation feedback, and recorded the final walkthrough.
-
-All five of us attended every meeting. The workload shifted between check-ins. When someone had less to do in one round, they usually took on more in a later one.
+Xing Wu designed and analyzed the initial needfinding survey. Jiayi Chen conducted the heuristic evaluation, designed the first prototype evaluation survey, documented the initial prototypes, and helped plan the second iteration. Zihan Zheng wrote the first check-in introduction, developed the prototypes, and integrated them into the final prototype. Yue Lu consolidated the needfinding plan and results, reviewed and submitted our first two check-ins, analyzed the first evaluation, and recorded the final walkthrough. All five of us attended every meeting, and the workload shifted between check-ins.
 
 \textbf{Overall Reflection}
 
-The final evaluation made me more careful about interpreting usability results. Thirteen people reported scheduling the reminder, and twelve of them correctly identified the saved date and time. Those numbers looked encouraging. But one respondent said they searched the bottom navigation and never found the reminder. Their comment showed a problem that the confirmation results alone could not explain: people could understand the confirmation once they reached it and still struggle to find the feature.
-
-We discussed findings like this in our weekly meetings, which helped me think through what the results actually supported. If I repeated the evaluation, I would ask participants to “remind Alex tomorrow” and watch where they looked first. Our survey named the “Remind Alex” button. That made the task instructions clearer, but it also meant we learned less about whether people could find the feature on their own.
+The final evaluation taught me to interpret usability results carefully. Thirteen respondents reported scheduling the reminder, and twelve correctly identified the scheduled date and time. However, one respondent searched the bottom navigation and never found the reminder. This showed that understanding the confirmation and finding the feature are different problems. I wish I had recognized this distinction earlier. Next time, I would ask participants to “remind Alex tomorrow” without naming the button and observe where they look first. Our guided instructions improved clarity but limited what we learned about discoverability.
 
 \clearpage
-\section{Appendix}\label{appendix}
 \appendix
 \input{survey_appendix}
 \input{heuristic_appendix}
@@ -736,7 +735,7 @@ We discussed findings like this in our weekly meetings, which helped me think th
 	\label{fig:payment_reminder_after.png}
 \end{figure}
 
-\section{Raw Survey And Responses}
+\section{Initial Evaluation Survey and Responses}\label{app:initial-evaluation-survey}
 \href{https://github.com/ZihanZheng2000/Group-Project/blob/main/Shared%20Expense%20App%20Design%20Evaluation%20Survey.xlsx}{Shared Expense App Design Evaluation Survey}
 
 \section{Final Prototype Walkthrough}
